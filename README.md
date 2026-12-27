@@ -39,7 +39,7 @@ A browser built for keeping the Open, Private and Sustainable Web alive. Based o
     <br />
     <a href="https://floorp.app">Official Site</a>
     ・
-    <a href="#-download--install">Download</a>
+    <a href="#-download---install">Download</a>
     ・
     <a href="https://blog.floorp.app">Blog & Release Notes</a>
     ・
